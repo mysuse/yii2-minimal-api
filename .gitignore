@@ -14,6 +14,8 @@ Thumbs.db
 
 # composer vendor dir
 /vendor
+#Database files
+/database
 
 # composer itself is not needed
 composer.phar
