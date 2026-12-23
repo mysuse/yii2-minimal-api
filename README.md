@@ -61,7 +61,9 @@ Edit the file `config/db.php` with real data, for example:
 return [
      'class' => 'yii\db\Connection',
      //default database sqlite file is stored on /database folder, you can adjust for your need
-     'dsn' => 'sqlite:' . dirname(__DIR__) . '/database/database.sqlite',
+     'dsn' => 'sqlite:@app/runtime/database.sqlite',
+     //You can adjust where the database file stored
+     //'dsn' => 'sqlite:' . dirname(__DIR__) . '/database/database.sqlite',
      'charset' => 'utf8',
     // Optional: Enable foreign keys and WAL mode for better concurrency
     'on afterOpen' => function ($event) {
@@ -84,7 +86,7 @@ return [
 ```
 
 **NOTES:**
-- Yii will create the sqlite database for you
+- Yii will create the sqlite database for you in /runtime folder
 - Check and edit the other files in the `config/` directory to customize your application as required.
 
 ## Check 

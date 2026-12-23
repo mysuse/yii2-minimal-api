@@ -15,7 +15,8 @@ Thumbs.db
 # composer vendor dir
 /vendor
 #Database files
-/database
+/database/*
+!/database/.gitkeep
 
 # composer itself is not needed
 composer.phar
