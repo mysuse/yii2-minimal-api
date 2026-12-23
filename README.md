@@ -52,10 +52,26 @@ http://localhost/
 CONFIGURATION
 -------------
 
-### Database
+### Database 
 
 Edit the file `config/db.php` with real data, for example:
 
+### SQLITE Database 
+```php
+return [
+     'class' => 'yii\db\Connection',
+     //default database sqlite file is stored on /database folder, you can adjust for your need
+     'dsn' => 'sqlite:' . dirname(__DIR__) . '/database/database.sqlite',
+     'charset' => 'utf8',
+    // Optional: Enable foreign keys and WAL mode for better concurrency
+    'on afterOpen' => function ($event) {
+        $event->sender->createCommand('PRAGMA foreign_keys = ON;')->execute();
+        $event->sender->createCommand('PRAGMA journal_mode = WAL;')->execute();
+    },
+];
+
+```
+### MySQL Database 
 ```php
 return [
     'class' => 'yii\db\Connection',
@@ -64,8 +80,14 @@ return [
     'password' => '1234',
     'charset' => 'utf8',
 ];
+
 ```
 
 **NOTES:**
-- Yii won't create the database for you, this has to be done manually before you can access it.
+- Yii will create the sqlite database for you
 - Check and edit the other files in the `config/` directory to customize your application as required.
+
+## Check 
+Once your webserver up and ready, you should be able to access the following urls:
+- http://127.0.0.1:8427/v1/site/index
+
