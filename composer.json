@@ -1,13 +1,13 @@
 {
-    "name": "samdark/yii2-minimal",
-    "description": "Yii 2 minimal Application Template",
+    "name": "mysuse/yii2-minimal-api",
+    "description": "Yii 2 minimal Application Template fir API projects",
     "keywords": ["yii", "framework", "minimal", "application template"],
-    "homepage": "https://github.com/samdark/yii2-minimal",
+    "homepage": "https://github.com/mysuse/yii2-minimal-api",
     "type": "project",
     "license": "BSD-3-Clause",
     "support": {
-        "issues": "https://github.com/samdark/yii2-minimal/issues?state=open",
-        "source": "https://github.com/samdark/yii2-minimal"
+        "issues": "https://github.com/mysuse/yii2-minimal-api/issues?state=open",
+        "source": "https://github.com/mysuse/yii2-minimal-api"
     },
     "minimum-stability": "stable",
     "require": {
