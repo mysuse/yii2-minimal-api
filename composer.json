@@ -1,6 +1,6 @@
 {
     "name": "mysuse/yii2-minimal-api",
-    "description": "Yii 2 minimal Application Template fir API projects",
+    "description": "Yii 2 minimal Application Template For API projects",
     "keywords": ["yii", "framework", "minimal", "application template"],
     "homepage": "https://github.com/mysuse/yii2-minimal-api",
     "type": "project",
